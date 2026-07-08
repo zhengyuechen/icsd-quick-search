@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Quick Search for ICSD",
+  "version": "1.0.0",
+  "description": "One-click composition search on ICSD. Open an ICSD link with #elements=La O I to auto-fill the form and run the query.",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://icsd.fiz-karlsruhe.de/*",
+        "*://icsd.products.fiz-karlsruhe.de/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "48": "icon.png"
+  }
+}

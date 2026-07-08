@@ -1,0 +1,8 @@
+# OS / editor noise
+.DS_Store
+
+# Store-submission packages
+*.zip
+
+# In case tooling is added later
+node_modules/
