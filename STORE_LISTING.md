@@ -66,7 +66,13 @@ Example trigger URL (requires an ICSD login to see results):
 https://icsd.fiz-karlsruhe.de/search/basic.xhtml#elements=Tb%20O%20I
 ```
 
-## Still required (only you can do these)
+## Screenshot
 
-- Chrome Web Store **developer account + one-time $5 fee**.
-- At least **one screenshot** (1280×800 or 640×400) of the extension in action — capture from a logged-in ICSD session (send me a raw grab and I'll crop/annotate to spec).
+Ready: **`screenshot1-1280x800.png`** (1280×800) — ICSD basic search with the composition
+auto-filled ("Tb O I", 3 elements). Upload it in the listing's *Screenshots* section;
+screenshots are uploaded in the dashboard, **not** bundled in the extension zip. Source:
+`screenshot1.png` (2692×1724).
+
+## Still required (only you can do this)
+
+- Chrome Web Store **developer account + one-time $5 fee** (enable 2-factor auth on the Google account first).
