@@ -4,5 +4,6 @@
 # Store-submission packages
 *.zip
 
-# In case tooling is added later
-node_modules/
+# Local prep — kept on disk, not published to the repo
+make_icons.py
+STORE_LISTING.md

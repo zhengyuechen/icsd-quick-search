@@ -7,7 +7,7 @@ Upload package: `quick-search-for-icsd-v1.0.0.zip` (rebuild with
 ## Listing fields
 
 - **Name:** Quick Search for ICSD
-- **Summary (≤132):** One-click composition search on ICSD — open an ICSD link with `#elements=La O I` and it fills the form and runs the query.
+- **Summary (≤132):** One-click composition search on ICSD — open an ICSD link with `#elements=U Te` and it fills the form and runs the query.
 - **Category:** Productivity
 - **Language:** English
 - **Visibility:** Unlisted (install by link) if this is mainly for the lab; Public if you want it discoverable.
@@ -22,7 +22,7 @@ ICSD's basic search runs as a session-based web app, so a plain URL can't launch
 search. This extension bridges that: open an ICSD page with the elements in the URL
 hash — for example
 
-  https://icsd.fiz-karlsruhe.de/search/basic.xhtml#elements=Tb%20O%20I
+  https://icsd.fiz-karlsruhe.de/search/basic.xhtml#elements=U%20Te
 
 — and it fills the Composition and Number of Elements fields and clicks Run Query for
 you. With no #elements= in the URL it does nothing, so normal ICSD use is unaffected.
@@ -63,13 +63,13 @@ With no `#elements=` in the URL it does nothing. No network requests, no remote 
 data collection — only DOM fill + a button click on the two ICSD domains.
 
 Example trigger URL (requires an ICSD login to see results):
-https://icsd.fiz-karlsruhe.de/search/basic.xhtml#elements=Tb%20O%20I
+https://icsd.fiz-karlsruhe.de/search/basic.xhtml#elements=U%20Te
 ```
 
 ## Screenshot
 
-Ready: **`screenshot1-1280x800.png`** (1280×800) — ICSD basic search with the composition
-auto-filled ("Tb O I", 3 elements). Upload it in the listing's *Screenshots* section;
+Ready: **`screenshot1_annotated.png`** (1280×800) — ICSD basic search with the composition
+auto-filled ("U Te", 2 elements). Upload it in the listing's *Screenshots* section;
 screenshots are uploaded in the dashboard, **not** bundled in the extension zip. Source:
 `screenshot1.png` (2692×1724).
 

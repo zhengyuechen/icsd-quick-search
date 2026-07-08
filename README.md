@@ -1,7 +1,7 @@
 # Quick Search for ICSD
 
 A tiny Chrome extension that turns an ICSD link into a **one-click composition search**.
-Open ICSD with `#elements=La O I` in the URL and the extension fills the **Composition**
+Open ICSD with `#elements=U Te` in the URL and the extension fills the **Composition**
 and **Number of Elements** fields and clicks **Run Query** for you.
 
 Useful because the ICSD basic search is a session-based JSF app whose search **cannot be
@@ -24,8 +24,8 @@ gap: any page can hand ICSD a composition through the URL hash, and the search j
 Link to ICSD with the elements in the URL hash, space-separated (URL-encoded):
 
 ```html
-<a href="https://icsd.fiz-karlsruhe.de/search/basic.xhtml#elements=Tb%20O%20I" target="_blank">
-  Search ICSD for TbOI
+<a href="https://icsd.fiz-karlsruhe.de/search/basic.xhtml#elements=U%20Te" target="_blank">
+  Search ICSD for UTe2
 </a>
 ```
 
@@ -33,7 +33,7 @@ Or open it from JavaScript:
 
 ```javascript
 function searchICSD(elements) {
-  // elements: "Tb O I" or ["Tb", "O", "I"]
+  // elements: "U Te" or ["U", "Te"]
   if (Array.isArray(elements)) elements = elements.join(" ");
   window.open(
     "https://icsd.fiz-karlsruhe.de/search/basic.xhtml#elements=" + encodeURIComponent(elements)
@@ -41,11 +41,11 @@ function searchICSD(elements) {
 }
 ```
 
-The hash accepts either `La%20O%20I` (encoded spaces) or `La+O+I`.
+The hash accepts either `U%20Te` (encoded spaces) or `U+Te`.
 
 ## How it works
 
-1. A page opens ICSD with `#elements=La O I` in the URL hash.
+1. A page opens ICSD with `#elements=U Te` in the URL hash.
 2. The content script reads the hash on page load (retrying up to 15 s for the slow JSF render).
 3. It locates the **Composition** and **Number of Elements** inputs by their labels — resolving
    JSF `<label for>` wrappers down to the real `<input>` — fills them, and clicks **Run Query**.
@@ -72,11 +72,10 @@ Zero build step — plain Manifest V3 with a single content script:
 manifest.json               # MV3 manifest, content-script + icon registration
 content.js                  # hash parser + label-based field filler + submit
 icon16/32/48/128.png        # icon set (OPb4 tetrahedron + search badge)
-make_icons.py               # regenerates the icon set from one design (needs Pillow)
 ```
 
 Edit and reload from `chrome://extensions/`. To package for the store, zip the folder
-contents (not the parent folder). To tweak the icon, edit `make_icons.py` and rerun it.
+contents (not the parent folder).
 
 ## License
 
