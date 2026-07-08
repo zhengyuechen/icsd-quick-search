@@ -2,7 +2,7 @@
   "use strict";
 
   // ── Parse hash ──────────────────────────────────────────────
-  // Expected format:  #elements=La%20O%20I  or  #elements=La+O+I
+  // Expected format:  #elements=U%20Te  or  #elements=U+Te
   var match = location.hash.match(/elements=([^&]*)/);
   if (!match) return; // no elements in hash → do nothing
 
