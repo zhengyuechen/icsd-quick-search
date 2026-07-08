@@ -69,17 +69,14 @@ only automates the search form, it does not provide or bypass access.
 Zero build step — plain Manifest V3 with a single content script:
 
 ```
-manifest.json   # MV3 manifest, content-script registration
-content.js       # hash parser + label-based field filler + submit
-icon.png         # 48×48 (a 128×128 is still needed for the store listing — see below)
+manifest.json               # MV3 manifest, content-script + icon registration
+content.js                  # hash parser + label-based field filler + submit
+icon16/32/48/128.png        # icon set (OPb4 tetrahedron + search badge)
+make_icons.py               # regenerates the icon set from one design (needs Pillow)
 ```
 
 Edit and reload from `chrome://extensions/`. To package for the store, zip the folder
-contents (not the parent folder).
-
-> **Before submitting to the Chrome Web Store:** provide a **128×128** icon (the store
-> requires it; 16/32/128 are also recommended in the manifest). The bundled `icon.png` is
-> only 48×48.
+contents (not the parent folder). To tweak the icon, edit `make_icons.py` and rerun it.
 
 ## License
 

@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Quick Search for ICSD",
   "version": "1.0.0",
-  "description": "One-click composition search on ICSD. Open an ICSD link with #elements=La O I to auto-fill the form and run the query.",
+  "description": "One-click composition search on ICSD. Open an ICSD link with #elements=Tb%20O%20I to auto-fill the form and run the query.",
   "content_scripts": [
     {
       "matches": [
@@ -14,6 +14,9 @@
     }
   ],
   "icons": {
-    "48": "icon.png"
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
   }
 }
